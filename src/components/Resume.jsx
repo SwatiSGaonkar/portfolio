@@ -39,7 +39,7 @@ function Resume() {
             <span>2021 – 2023</span>
 
             <p>
-Completed my Pre-University education with a focus on PCMB (Physics, Chemistry, Mathematics, and Biology), with 95.66%.            </p>
+Completed my Pre-University education with a focus on PCMB (Physics, Chemistry, Mathematics, and Biology), with 90.5%.            </p>
           </div>
         </div>
 
