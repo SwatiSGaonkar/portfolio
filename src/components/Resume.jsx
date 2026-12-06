@@ -25,7 +25,7 @@ function Resume() {
             <span>2023 – Present</span>
 
             <p>
-              currently pursuing my Bachelor's degree at Sahyadri College Of Engineering and Management, Mangalore with a current CGPA of 8.66.
+              currently pursuing my Bachelor's degree at Sahyadri College Of Engineering and Management, Mangalore with a current CGPA of 8.75.
             </p>
           </div>
         </div>

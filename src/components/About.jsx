@@ -40,7 +40,7 @@ function About() {
       </p>
 
        <p className="about-text">
-        I’m currently pursuing my Bachelor's degree at Sahyadri College Of Engineering and Management, Mangalore with a current CGPA of 8.66.
+        I’m currently pursuing my Bachelor's degree at Sahyadri College Of Engineering and Management, Mangalore with a current CGPA of 8.75.
       </p>
 
       <h2 className="sub-title">What I'm Doing</h2>
